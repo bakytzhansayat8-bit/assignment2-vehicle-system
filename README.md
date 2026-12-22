@@ -34,7 +34,7 @@ the parent constructor.
 ## How to Run
 
 ```bash
-cd src
+![Output](<output.png (2).png>)
 javac *.java
 java Main
 ```
