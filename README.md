@@ -34,14 +34,14 @@ the parent constructor.
 ## How to Run
 
 ```bash
-![Output](<output.png (2).png>)
 javac *.java
 java Main
 ```
 
 ## Output
 
-![Output](docs/screenshots/output.png)
+![Output](output.png%20%282%29.png)
+
 
 ## Reflection
 
